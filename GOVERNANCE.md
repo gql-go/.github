@@ -36,6 +36,15 @@ maintainers cannot agree, and who administers the organization.
 - The compatibility and specification commitments in the `graphql` README and
   `AGENTS.md` bind every decision, including the lead maintainer's.
 
+## Announcements
+
+Maintainers post in
+[Announcements](https://github.com/orgs/gql-go/discussions/categories/announcements)
+for every minor release, for decisions that affect users (such as raising the
+minimum Go version) and for new maintainers. The maintainer who cuts a minor
+release posts its announcement, starting from the prefilled link in the
+`Release` workflow summary. Patch releases need no announcement.
+
 ## Becoming a maintainer
 
 A contributor with a sustained record of useful pull requests and reviews can
