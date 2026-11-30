@@ -1,0 +1,49 @@
+name: Bug report
+description: Something does not work as documented.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a difference from the GraphQL specification, use the "Specification
+        divergence" template instead. Security problems go to a private report;
+        see the security policy.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Module version (`go list -m github.com/gql-go/...`).
+      placeholder: v0.9.0
+    validations:
+      required: true
+  - type: input
+    id: go
+    attributes:
+      label: Go version
+      placeholder: go1.27.3 linux/amd64
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: A minimal reproduction (schema, query, variables) is the fastest way to a fix.
+      render: go
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: dropdown
+    id: regression
+    attributes:
+      label: Did this work in graphql-go v0.8.1 (or handler v0.2.4)?
+      options:
+        - "Not sure"
+        - "Yes, it is a regression"
+        - "No, it never worked"
+    validations:
+      required: true

@@ -1,0 +1,44 @@
+name: Specification divergence
+description: Behaviour that differs from the GraphQL specification or the reference implementation.
+labels: [spec-divergence, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The reference is the [GraphQL specification](https://spec.graphql.org/)
+        and `graphql-js` for `gql-go/graphql`, and the
+        [GraphQL over HTTP specification](https://graphql.github.io/graphql-over-http/)
+        and `graphql-http` for `gql-go/handler`.
+  - type: input
+    id: section
+    attributes:
+      label: Specification section
+      description: Link to the section that describes the expected behaviour.
+      placeholder: https://spec.graphql.org/October2021/#sec-Coercing-Variable-Values
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: v0.9.0
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Input
+      description: Schema, document and variables (or HTTP request) that show the difference.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Result from gql-go
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Result from the reference implementation
+      description: The output of graphql-js or graphql-http for the same input, if you have it.

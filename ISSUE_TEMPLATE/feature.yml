@@ -1,0 +1,34 @@
+name: Feature request
+description: New functionality or a change to an existing API.
+labels: [feature, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the roadmap in the `gql-go/graphql` README first; if your request
+        is already there, comment on its issue instead. Changes must keep code
+        written for graphql-go v0.8.1 compiling and behaving the same way, so a
+        change in behaviour has to be opt-in.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: The API you would like, as Go code if possible.
+      render: go
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and workarounds
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to implement this.
