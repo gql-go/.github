@@ -11,7 +11,7 @@ that enables it. -->
 ## Checklist
 
 - [ ] The title follows Conventional Commits (`feat:`, `fix:`, `docs:`, ...); it becomes the commit message.
-- [ ] New or changed behaviour has tests; inherited tests are unchanged.
+- [ ] New or changed behaviour has tests; existing cases and assertions in inherited tests are unchanged.
 - [ ] `go vet ./...` and `go test ./...` pass locally.
 - [ ] Changes in behaviour are opt-in.
 - [ ] An AI tool wrote a substantial part of this change, and I have reviewed and tested all of it.
