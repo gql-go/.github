@@ -18,3 +18,12 @@ advisory unless you prefer otherwise.
 Security fixes are released for the latest minor version of each module.
 Upgrading within `v0` is meant to be safe: changes are additive and changes in
 behaviour are opt-in.
+
+The last lines that build with Go 1.21 also receive security fixes until Go 1.27
+reaches end of support, expected in August 2027, for users who cannot upgrade Go
+yet:
+
+| Module | Line | Minimum Go | Security fixes until | Branch |
+| --- | --- | --- | --- | --- |
+| `github.com/gql-go/graphql` | `v0.9.x` | 1.21 | Go 1.27 end of support | `release-0.9` |
+| `github.com/gql-go/handler` | `v0.3.x` | 1.21 | Go 1.27 end of support | `release-0.3` |
