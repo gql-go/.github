@@ -17,7 +17,9 @@ advisory unless you prefer otherwise.
 
 Security fixes are released for the latest minor version of each module.
 Upgrading within `v0` is meant to be safe: changes are additive and changes in
-behaviour are opt-in.
+behaviour are opt-in. The exception is a security fix that cannot be made safe as
+an option: it may change the default behaviour, even in a patch release, and its
+advisory and release notes say what changed and what to do.
 
 The last lines that build with Go 1.21 also receive security fixes until Go 1.27
 reaches end of support, expected in August 2027, for users who cannot upgrade Go
