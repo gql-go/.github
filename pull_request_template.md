@@ -12,9 +12,10 @@ the repository's AGENTS.md. -->
 ## Behaviour change
 
 <!-- If working code can observe this change, a fix included, link the entry
-you added under "Next release" in the Upgrading guide
-(docs/content/docs/upgrading.md in gql-go/graphql): who is affected, what
-changed and how to adjust the code. Otherwise write "None". -->
+you added to the Upgrading guide in gql-go/graphql: the "Next release" page
+(docs/content/docs/upgrading/next.md) for graphql, or "Next release" in the
+handler page (docs/content/docs/upgrading/handler.md). It says who is
+affected, what changed and how to adjust the code. Otherwise write "None". -->
 
 ## Checklist
 
