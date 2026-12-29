@@ -7,6 +7,7 @@ through GitHub instead:
 
 - [`gql-go/graphql`](https://github.com/gql-go/graphql/security/advisories/new)
 - [`gql-go/handler`](https://github.com/gql-go/handler/security/advisories/new)
+- [`gql-go/otelgql`](https://github.com/gql-go/otelgql/security/advisories/new)
 
 Include the affected version, a description of the problem and, if possible, a
 minimal reproduction. A maintainer will acknowledge the report within seven
