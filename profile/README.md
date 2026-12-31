@@ -7,7 +7,7 @@ Community-maintained GraphQL for Go, continuing
 - [`graphql`](https://github.com/gql-go/graphql): the GraphQL implementation.
 - [`handler`](https://github.com/gql-go/handler): an `http.Handler` for it.
 - [`otelgql`](https://github.com/gql-go/otelgql): OpenTelemetry traces and metrics
-  for it. Not released yet.
+  for it.
 
 Code written for `graphql-go/graphql` `v0.8.1` keeps compiling: the API only
 grows. Inherited bugs are fixed in the default behaviour, changes to valid
